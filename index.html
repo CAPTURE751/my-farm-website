@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Your Farm Name] - Fresh from the Land</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-green-50 text-gray-800">
+
+  <!-- Navbar -->
+  <header class="bg-green-700 text-white shadow-md">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">[Your Farm Name]</h1>
+      <nav>
+        <ul class="flex space-x-6">
+          <li><a href="#home" class="hover:text-yellow-300">Home</a></li>
+          <li><a href="#crops" class="hover:text-yellow-300">Crops</a></li>
+          <li><a href="#livestock" class="hover:text-yellow-300">Livestock</a></li>
+          <li><a href="#products" class="hover:text-yellow-300">Products</a></li>
+          <li><a href="#about" class="hover:text-yellow-300">About Us</a></li>
+          <li><a href="#contact" class="hover:text-yellow-300">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative bg-cover bg-center h-[80vh]" style="background-image: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');">
+    <div class="absolute inset-0 bg-black bg-opacity-50 flex flex-col justify-center items-center text-center text-white p-6">
+      <h2 class="text-4xl md:text-6xl font-bold mb-4">Fresh From the Land</h2>
+      <p class="text-lg md:text-2xl mb-6">Healthy crops, happy animals, and quality produce for your family.</p>
+      <a href="#products" class="bg-yellow-400 text-black px-6 py-3 rounded-lg font-semibold hover:bg-yellow-500">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Crops Section -->
+  <section id="crops" class="py-12 max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-green-700 mb-6">Our Crops</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-4 shadow rounded-lg">
+        <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443" alt="Vegetables" class="rounded-md mb-4">
+        <h4 class="text-xl font-semibold">Vegetables</h4>
+        <p>Fresh seasonal vegetables straight from our farm to your kitchen.</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded-lg">
+        <img src="https://images.unsplash.com/photo-1592928302814-38a98b2d41bb" alt="Maize" class="rounded-md mb-4">
+        <h4 class="text-xl font-semibold">Maize</h4>
+        <p>Organically grown maize, perfect for ugali and animal feed.</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded-lg">
+        <img src="https://images.unsplash.com/photo-1567360425618-1594206637d2" alt="Fruits" class="rounded-md mb-4">
+        <h4 class="text-xl font-semibold">Fruits</h4>
+        <p>Sweet and juicy fruits harvested at peak freshness.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Livestock Section -->
+  <section id="livestock" class="bg-green-100 py-12 px-6">
+    <h3 class="text-3xl font-bold text-green-700 mb-6 text-center">Our Livestock</h3>
+    <div class="grid md:grid-cols-3 gap-6 max-w-7xl mx-auto">
+      <div class="bg-white p-4 shadow rounded-lg text-center">
+        <img src="https://images.unsplash.com/photo-1526318472351-bc6fa96cfe4d" alt="Cows" class="rounded-md mb-4">
+        <h4 class="text-xl font-semibold">Cows</h4>
+        <p>Dairy cows producing high-quality fresh milk daily.</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded-lg text-center">
+        <img src="https://images.unsplash.com/photo-1598711702601-79cbb0edcbb7" alt="Goats" class="rounded-md mb-4">
+        <h4 class="text-xl font-semibold">Goats</h4>
+        <p>Healthy goats raised for meat and milk.</p>
+      </div>
+      <div class="bg-white p-4 shadow rounded-lg text-center">
+        <img src="https://images.unsplash.com/photo-1588167056546-65b7d198cd2b" alt="Chickens" class="rounded-md mb-4">
+        <h4 class="text-xl font-semibold">Chickens</h4>
+        <p>Free-range chickens providing fresh eggs daily.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-12 max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-green-700 mb-6">Farm Products</h3>
+    <p>We sell fresh produce including vegetables, milk, eggs, and fruits. Contact us for bulk orders or visit our farm shop.</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="bg-green-50 py-12 px-6">
+    <h3 class="text-3xl font-bold text-green-700 mb-6">About Us</h3>
+    <p>At [Your Farm Name], we believe in sustainable farming and healthy living. Our mission is to provide nutritious, affordable, and eco-friendly farm produce to our community while preserving the environment for future generations.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-12 px-6 bg-green-100">
+    <h3 class="text-3xl font-bold text-green-700 mb-6">Contact Us</h3>
+    <form class="max-w-xl space-y-4">
+      <input type="text" placeholder="Your Name" class="w-full border p-3 rounded">
+      <input type="email" placeholder="Your Email" class="w-full border p-3 rounded">
+      <textarea placeholder="Your Message" class="w-full border p-3 rounded"></textarea>
+      <button class="bg-green-700 text-white px-6 py-3 rounded-lg hover:bg-green-800">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-700 text-white text-center py-6 mt-12">
+    <p>&copy; 2025 [Your Farm Name]. All rights reserved.</p>
+    <p>Follow us on 
+      <a href="#" class="underline">Facebook</a>, 
+      <a href="#" class="underline">Instagram</a>, 
+      <a href="#" class="underline">TikTok</a>
+    </p>
+  </footer>
+
+</body>
+</html>
